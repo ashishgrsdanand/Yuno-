@@ -195,7 +195,7 @@ The project is organized by responsibility to keep execution logic, APIs, persis
 Setup Instructions
 Clone Repository
 git clone <your-repo-url>
-cd ai-agent-platform
+<!-- cd ai-agent-platform -->
 Backend Setup
 cd backend
 
